@@ -1,0 +1,11 @@
+year,area_ha,production_mt,source
+2015,106800,413415,Kilimodata/KNBS
+2016,106303,406434,Kilimodata/KNBS
+2017,106557,393669,Kilimodata/KNBS
+2018,107681,548196,Kilimodata/KNBS (flagged as possible outlier)
+2019,106549,426499,KNBS 2025 Table 3.3
+2020,104850,489056,KNBS 2025 Table 3.3 (used instead of the inconsistent 2012-2020 entry)
+2021,105190,400402,KNBS 2025 Table 3.3
+2022,95140,340542,KNBS 2025 Table 3.3
+2023,125065,448011,KNBS 2025 Table 3.3 (provisional)
+2024,124976,423156,AFA 2024

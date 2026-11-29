@@ -1,0 +1,8 @@
+,LinearReg |coef|,RandomForest,XGBoost,PLS |coef|,MEAN SCORE
+mean_temp_c,1.0,0.8398,1.0,1.0,0.9599
+gdd,0.0879,1.0,0.5934,0.9793,0.6651
+mean_humidity_pct,0.3503,0.7956,0.2433,0.275,0.4161
+max_dry_spell_days,0.7845,0.2015,0.0928,0.4415,0.3801
+season_rainfall_mm,0.2414,0.7133,0.2227,0.0015,0.2947
+mean_solar_mj,0.07,0.5094,0.1254,0.2656,0.2426
+mean_wind_ms,0.0572,0.297,0.0802,0.0602,0.1237

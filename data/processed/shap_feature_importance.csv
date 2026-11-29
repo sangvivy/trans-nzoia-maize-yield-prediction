@@ -1,0 +1,4 @@
+Feature,Mean |SHAP|
+growing_degree_days,0.17753775985872353
+mean_relative_humidity,0.11087143065363211
+seasonal_rainfall_mm,0.0754613736463264
