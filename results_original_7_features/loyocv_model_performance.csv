@@ -1,7 +1,0 @@
-,LOYOCV RMSE (t/ha),LOYOCV MAE (t/ha),LOYOCV R2
-XGBoost,0.4292,0.3503,0.2671
-PLS Regression,0.4721,0.3996,0.1133
-SVR (RBF),0.4724,0.3666,0.1124
-Random Forest,0.521,0.4033,-0.0799
-[Baseline: mean of other years],0.5571,0.424,-0.2346
-Linear Regression,2.3081,1.845,-20.1923
